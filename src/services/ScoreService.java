@@ -18,8 +18,6 @@ import java.util.List;
  * - saveScore()  appends one line to scores/scores.txt with a FileOutputStream.
  * - loadScores() reads the whole file with a FileInputStream.
  *
- * The folder is relative to the directory where the program is started
- * (the project folder when you use VS Code or "mvn javafx:run").
  */
 public class ScoreService {
 
@@ -84,6 +82,7 @@ public class ScoreService {
 
     /** Best scores of one difficulty: fewest moves first, then fastest time. */
     public List<ScoreEntry> getTopScores(Difficulty difficulty, int limit) throws IOException {
+        
         return loadScores().stream()
                 .filter(entry -> entry.difficulty() == difficulty)
                 .sorted(Comparator.comparingInt(ScoreEntry::moves).thenComparingInt(ScoreEntry::seconds))

@@ -44,7 +44,7 @@ public final class GameManager {
     /**
      * Tries to slide the tile at (row, col).
      *
-     * @return true if the tile moved. Illegal moves (or moves after the victory)
+     * return true if the tile moved. Illegal moves (or moves after the victory)
      *         change nothing and do not count.
      */
     public boolean tryMove(int row, int col) {
@@ -60,6 +60,7 @@ public final class GameManager {
     }
 
     /** Called once per second by the controller's timer. */
+    // Will be called in PuzzleController.onTimerTick() to add the time 
     public void tick() {
         if (running) {
             elapsedSeconds++;
