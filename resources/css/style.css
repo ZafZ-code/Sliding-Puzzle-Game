@@ -1,0 +1,204 @@
+/* Sliding Puzzle - dark theme.
+   Colors: background #0f172a, cards #1e293b, accent amber #f59e0b */
+
+.root-pane {
+    -fx-background-color: #0f172a;
+}
+
+/* ---------- Texts ---------- */
+.title {
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f8fafc;
+}
+
+.title-small {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f8fafc;
+}
+
+.subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #94a3b8;
+    -fx-text-alignment: center;
+}
+
+.section-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f59e0b;
+}
+
+.status-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #94a3b8;
+}
+
+.stat-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f1f5f9;
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 10;
+    -fx-padding: 8 16 8 16;
+}
+
+/* ---------- Inputs and buttons ---------- */
+.text-field {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 10;
+    -fx-border-color: #334155;
+    -fx-border-radius: 10;
+    -fx-text-fill: #f1f5f9;
+    -fx-prompt-text-fill: #64748b;
+    -fx-padding: 9 12 9 12;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused {
+    -fx-border-color: #f59e0b;
+}
+
+.difficulty-toggle {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 12;
+    -fx-border-color: #334155;
+    -fx-border-radius: 12;
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 15px;
+    -fx-padding: 12 22 12 22;
+    -fx-cursor: hand;
+}
+
+.difficulty-toggle:selected {
+    -fx-background-color: #f59e0b;
+    -fx-border-color: #f59e0b;
+    -fx-text-fill: #0f172a;
+    -fx-font-weight: bold;
+}
+
+.primary-button {
+    -fx-background-color: #f59e0b;
+    -fx-background-radius: 10;
+    -fx-text-fill: #0f172a;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 26 10 26;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #fbbf24;
+}
+
+.secondary-button {
+    -fx-background-color: #334155;
+    -fx-background-radius: 10;
+    -fx-text-fill: #f1f5f9;
+    -fx-font-size: 15px;
+    -fx-padding: 10 26 10 26;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #475569;
+}
+
+/* ---------- Puzzle ---------- */
+.puzzle-grid {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 18;
+    -fx-padding: 14;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 18, 0, 0, 4);
+}
+
+.tile {
+    -fx-background-color: #3b82f6;
+    -fx-background-radius: 12;
+    -fx-text-fill: white;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.tile:hover {
+    -fx-background-color: #60a5fa;
+}
+
+.tile:pressed {
+    -fx-background-color: #2563eb;
+}
+
+/* The empty position: a dark, dashed outline so it is clearly not a tile. */
+.tile-empty {
+    -fx-background-color: #0f172a;
+    -fx-background-radius: 12;
+    -fx-border-color: #475569;
+    -fx-border-radius: 12;
+    -fx-border-width: 2;
+    -fx-border-style: dashed;
+}
+
+/* ---------- Score table ---------- */
+.table-view {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 10;
+    -fx-control-inner-background: #1e293b;
+    -fx-control-inner-background-alt: #243247;
+    -fx-table-cell-border-color: transparent;
+    -fx-border-color: #334155;
+    -fx-border-radius: 10;
+}
+
+.table-view .column-header-background,
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #334155;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #f1f5f9;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: -fx-control-inner-background;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: -fx-control-inner-background-alt;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #475569;
+}
+
+.table-cell {
+    -fx-text-fill: #e2e8f0;
+    -fx-alignment: CENTER;
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: #94a3b8;
+}
+
+/* ---------- Victory dialog ---------- */
+.dialog-pane {
+    -fx-background-color: #1e293b;
+}
+
+.dialog-pane .label {
+    -fx-text-fill: #f1f5f9;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #334155;
+}
+
+.dialog-pane .button {
+    -fx-background-color: #f59e0b;
+    -fx-text-fill: #0f172a;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+}

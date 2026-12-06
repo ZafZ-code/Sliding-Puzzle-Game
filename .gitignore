@@ -1,0 +1,4 @@
+.vscode/*
+scores/*
+target/classes/*
+target/test-classes/*

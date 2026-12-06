@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" spacing="14.0" styleClass="root-pane"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controllers.MenuController">
+   <padding>
+      <Insets top="28.0" right="32.0" bottom="20.0" left="32.0" />
+   </padding>
+   <children>
+      <Label styleClass="title" text="Sliding Puzzle" />
+      <Label styleClass="subtitle" wrapText="true"
+             text="Slide the tiles into the empty space and put the numbers in order." />
+
+      <TextField fx:id="playerNameField" maxWidth="280.0" promptText="Your name" />
+
+      <HBox alignment="CENTER" spacing="12.0">
+         <fx:define>
+            <ToggleGroup fx:id="difficultyGroup" />
+         </fx:define>
+         <children>
+            <ToggleButton fx:id="easyToggle" selected="true" styleClass="difficulty-toggle"
+                          text="3 × 3  ·  Easy" toggleGroup="$difficultyGroup" />
+            <ToggleButton fx:id="hardToggle" styleClass="difficulty-toggle"
+                          text="4 × 4  ·  Hard" toggleGroup="$difficultyGroup" />
+         </children>
+      </HBox>
+
+      <HBox alignment="CENTER" spacing="12.0">
+         <children>
+            <Button onAction="#handleStart" styleClass="primary-button" text="Start Game" />
+            <Button onAction="#handleExit" styleClass="secondary-button" text="Exit" />
+         </children>
+      </HBox>
+
+      <Label styleClass="section-title" text="Top scores" />
+      <TableView fx:id="scoreTable" prefHeight="200.0" VBox.vgrow="ALWAYS">
+         <columns>
+            <TableColumn fx:id="playerColumn" sortable="false" text="Player" />
+            <TableColumn fx:id="movesColumn" sortable="false" text="Moves" />
+            <TableColumn fx:id="timeColumn" sortable="false" text="Time" />
+            <TableColumn fx:id="dateColumn" sortable="false" text="Date" />
+         </columns>
+      </TableView>
+
+      <Label fx:id="statusLabel" styleClass="status-label" wrapText="true" />
+   </children>
+</VBox>
